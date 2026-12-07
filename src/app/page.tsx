@@ -218,6 +218,14 @@ export default function Home() {
                   </div>
                   <h3 className="mt-1 text-2xl font-bold text-navy-900">{s.name}</h3>
                   <p className="mt-3 text-navy-700/80">{s.summary}</p>
+                  {s.price && (
+                    <div className="mt-5 rounded-2xl bg-gradient-to-br from-navy-900 to-brand-600 px-5 py-4 text-white">
+                      <p className="text-sm text-brand-100">{s.priceNote}</p>
+                      <p className="mt-1 font-display text-3xl font-bold text-amber-300">
+                        {s.price} <span className="text-base font-semibold text-white">บาท*</span>
+                      </p>
+                    </div>
+                  )}
                   <ul className="mt-5 space-y-2.5">
                     {s.highlights.map((h) => (
                       <li key={h} className="flex items-start gap-2.5 text-navy-800">
@@ -226,6 +234,11 @@ export default function Home() {
                       </li>
                     ))}
                   </ul>
+                  {s.price && (
+                    <p className="mt-4 text-xs text-navy-700/60">
+                      * เงื่อนไขเป็นไปตามแพ็กเกจ Starter (จำกัดสิทธิ์โปรโมชัน 5 ธุรกิจแรกต่อเดือน)
+                    </p>
+                  )}
                   <div className="mt-auto flex flex-col gap-3 pt-8 sm:flex-row">
                     <Link
                       href={`/services/${s.slug}/`}

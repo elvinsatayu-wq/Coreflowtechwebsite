@@ -8,7 +8,7 @@ export const site = {
   url: "https://coreflowtech.net",
   tagline: "Smart Software for a Better Business",
   description:
-    "CoreFlow Tech ออกแบบและพัฒนาซอฟต์แวร์จัดการธุรกิจออนไลน์สำหรับองค์กร ระบบออกเอกสารทางธุรกิจ ระบบ Real Estate CRM ใช้งานบนคลาวด์ ปลอดภัย รองรับภาษีไทย VAT/WHT",
+    "CoreFlow Tech ออกแบบและพัฒนาซอฟต์แวร์จัดการธุรกิจออนไลน์สำหรับองค์กร ระบบออกเอกสารทางธุรกิจ ระบบ Sale CRM ใช้งานบนคลาวด์ ปลอดภัย รองรับภาษีไทย VAT/WHT",
 
   contact: {
     email: "coreflowtechnology@gmail.com",

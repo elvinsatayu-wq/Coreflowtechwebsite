@@ -17,7 +17,7 @@ npm start       # preview the out/ folder
 | Home page banners (auto-rotating) | `src/data/banners.ts` + put images in `public/banners/` |
 | Service list / packages | `src/data/services.ts` |
 | Business document system page | `src/app/services/business-documents/page.tsx` |
-| Real Estate CRM page | `src/app/services/real-estate-crm/page.tsx` |
+| Sale CRM page | `src/app/services/sale-crm/page.tsx` |
 
 ### Adding a banner
 1. Put the image in `public/banners/`. Use the same aspect ratio as the original, **2056 × 765 px**.
