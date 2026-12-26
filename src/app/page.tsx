@@ -236,7 +236,7 @@ export default function Home() {
                   </ul>
                   {s.price && (
                     <p className="mt-4 text-xs text-navy-700/60">
-                      * เงื่อนไขเป็นไปตามแพ็กเกจ Starter (จำกัดสิทธิ์โปรโมชัน 5 ธุรกิจแรกต่อเดือน)
+                      * เงื่อนไขเป็นไปตามแพ็กเกจ จำกัดสิทธิ์โปรโมชัน 5 ธุรกิจแรก
                     </p>
                   )}
                   <div className="mt-auto flex flex-col gap-3 pt-8 sm:flex-row">

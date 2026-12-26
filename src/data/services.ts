@@ -10,7 +10,7 @@ export type Service = {
   highlights: string[];
   image?: string;
   badge?: string;
-  /** ราคาโปรโมชัน เช่น "19,000" (บาท) */
+  /** ราคาโปรโมชัน เช่น "29,000" (บาท) */
   price?: string;
   priceNote?: string;
 };
@@ -44,7 +44,7 @@ export const services: Service[] = [
     ],
     image: "/images/sale-crm-card.webp",
     badge: "โปรโมชัน",
-    price: "19,000",
+    price: "29,000",
     priceNote: "จ่ายครั้งเดียวจบ · ไม่จำกัดจำนวนผู้ใช้งาน",
   },
 ];

@@ -25,7 +25,7 @@ import { site } from "@/data/site";
 export const metadata: Metadata = {
   title: "ระบบ Sale CRM",
   description:
-    "ระบบ Sale CRM เฉพาะทางสำหรับธุรกิจของคุณ จ่ายครั้งเดียวจบ 19,000 บาท ไม่จำกัดจำนวนผู้ใช้งาน ฟรีโดเมน .com โฮสติ้ง 1 ปี และปรับโลโก้/โทนสีตาม CI บริษัท",
+    "ระบบ Sale CRM เฉพาะทางสำหรับธุรกิจของคุณ จ่ายครั้งเดียวจบ 29,000 บาท ไม่จำกัดจำนวนผู้ใช้งาน ฟรีโดเมน .com โฮสติ้ง 1 ปี และปรับโลโก้/โทนสีตาม CI บริษัท",
 };
 
 const modules = [
@@ -150,7 +150,7 @@ export default function SaleCrmPage() {
               <div className="mt-7 inline-block rounded-2xl bg-gradient-to-br from-navy-900 to-brand-600 px-7 py-5 text-white shadow-xl shadow-brand-500/25">
                 <p className="font-semibold text-brand-100">จ่ายครั้งเดียวจบ</p>
                 <p className="font-display text-5xl font-bold text-amber-300 sm:text-6xl">
-                  19,000 <span className="text-2xl text-white">บาท*</span>
+                  29,000 <span className="text-2xl text-white">บาท*</span>
                 </p>
                 <p className="mt-1 font-medium">(ไม่จำกัดจำนวนผู้ใช้งาน)</p>
               </div>
@@ -162,7 +162,7 @@ export default function SaleCrmPage() {
                   className="inline-flex items-center justify-center gap-2 rounded-full bg-brand-500 px-7 py-3.5 font-semibold text-white shadow-xl shadow-brand-500/30 transition hover:bg-brand-600"
                 >
                   <LineIcon className="size-5" />
-                  ขอดูตัวอย่างระบบ (Demo) ฟรี
+                  ขอดู Demo ฟรี
                 </a>
                 <Link
                   href="/#contact"
@@ -184,9 +184,9 @@ export default function SaleCrmPage() {
       <section className="bg-brand-50/60 py-20 sm:py-24">
         <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-12">
           <SectionHeading
-            eyebrow="Starter Package"
+            eyebrow="Sale CRM Package"
             title="สิ่งที่คุณได้รับในแพ็กเกจ"
-            description="จ่ายครั้งเดียว 19,000 บาท ใช้งานได้ไม่จำกัดจำนวนผู้ใช้"
+            description="จ่ายครั้งเดียว 29,000 บาท ใช้งานได้ไม่จำกัดจำนวนผู้ใช้"
           />
           <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
             {perks.map(({ icon: Icon, tag, text, note }) => (
@@ -201,12 +201,12 @@ export default function SaleCrmPage() {
             ))}
           </div>
           <p className="mt-8 text-center text-sm text-navy-700/70">
-            * เงื่อนไขเป็นไปตามแพ็กเกจ Starter (จำกัดสิทธิ์โปรโมชัน 5 ธุรกิจแรกต่อเดือน)
+            * เงื่อนไขเป็นไปตามแพ็กเกจ จำกัดสิทธิ์โปรโมชัน 5 ธุรกิจแรก
           </p>
-          <div className="relative mx-auto mt-12 aspect-[1672/941] max-w-5xl overflow-hidden rounded-3xl shadow-2xl shadow-navy-900/20">
+          <div className="relative mx-auto mt-12 aspect-[1671/941] max-w-5xl overflow-hidden rounded-3xl shadow-2xl shadow-navy-900/20">
             <Image
               src="/images/sale-crm-promo.webp"
-              alt="โปรโมชันระบบ Sale CRM — จ่ายครั้งเดียวจบ 19,000 บาท ไม่จำกัดจำนวนผู้ใช้งาน"
+              alt="โปรโมชันระบบ Sale CRM — จ่ายครั้งเดียวจบ 29,000 บาท ไม่จำกัดจำนวนผู้ใช้งาน"
               fill
               sizes="(min-width: 1024px) 64rem, 100vw"
               className="object-cover"
